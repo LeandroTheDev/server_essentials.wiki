@@ -14,7 +14,7 @@
 - enableListHomeCommand
 - listHomeSyntaxes
 - ListHomeCommandShowCoords
-
+#
 - enableTpaCommand
 - tpaSyntaxes
 - tpaCommandDelay
@@ -29,7 +29,7 @@
 - tpaDenySyntaxes
 - enableTpaCancelCommand
 - tpaCancelSyntaxes
-
+#
 - enableBackCommand
 - backSyntaxes
 - backCooldown
@@ -41,5 +41,5 @@
 - enableBackForTpa
 - enableBackForDeath
 - enableBackResycle
-    
+#
 - enableExtendedLogs
